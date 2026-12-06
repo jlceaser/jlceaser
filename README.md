@@ -16,6 +16,4 @@
   <a href="https://jlceaser.github.io/SezerUzun/"><img src="assets/links/site.svg" height="38" alt="Ceaser's World: my personal site"></a>
   <a href="https://discord.com/invite/QDezpy4QtV"><img src="assets/links/discord.svg" height="38" alt="Discord"></a>
   <a href="https://x.com/jlceaser"><img src="assets/links/x.svg" height="38" alt="X: @jlceaser"></a>
-  <br>
-  <a href="https://certification-ads.apple.com/certificate/JHNfEJyEuw"><img src="assets/links/apple-ads.svg" height="38" alt="Apple Ads Certified: certificate"></a>
 </p>
