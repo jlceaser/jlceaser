@@ -25,6 +25,7 @@ LINKS = [  # (file, label, icon)
     ("site", "Ceaser's World", "sun"),
     ("discord", "Discord", "si:discord"),
     ("x", "@jlceaser", "si:x"),
+    ("apple-ads", "Apple Ads Certified", "si:apple"),
 ]
 
 
