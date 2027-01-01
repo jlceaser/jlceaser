@@ -182,7 +182,7 @@ def svg(weeks):
   @media (prefers-reduced-motion: reduce) {{ .static {{ display: inline; }} .drawn, .mover {{ display: none; }} }}"""
     anim = f'dur="{DRAW}s" begin="{START}s" fill="freeze" calcMode="linear" keyTimes="{key_times}"'
     body = f"""  <g class="fade" style="animation-delay:.05s">
-    <text x="40" y="52" class="eyebrow">02 — ONE LINE</text>
+    <text x="40" y="52" class="eyebrow">03 — ONE LINE</text>
     <text x="{W - 40}" y="52" text-anchor="end" class="eyebrow">{span.upper()} · UPDATED DAILY</text>
   </g>
   <g>{"".join(board)}</g>

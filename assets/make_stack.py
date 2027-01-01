@@ -22,8 +22,8 @@ KEYS = [
     ("rust", "Rust", "the Makine Discord bot"),
     ("typescript", "TypeScript", "the websites and their Workers"),
     ("cloudflare", "Cloudflare", "Workers · R2 · D1, the edge it all runs on"),
-    ("unity", "Unity · C#", "CEDRA prototypes and a Unity MCP server"),
-    ("raylib", "raylib", "One Line's engine, native C++ on Android"),
+    ("unity", "Unity · C#", "new CEDRA games and a Unity MCP server"),
+    ("raylib", "raylib", "One Line's engine, native C++ on Android and iOS"),
     ("kotlin", "Kotlin", "the Android side"),
     ("python", "Python", "tooling, build scripts, data"),
     ("blender", "Blender", "models and renders"),
@@ -199,7 +199,7 @@ def svg():
   @keyframes hide {{ 0%, 100% {{ opacity: 0; }} }}
   {chr(10).join("  " + f for f in frames)}"""
     tools = ", ".join(f"{name} ({note})" for _, name, note in KEYS)
-    body = f"""  <text x="40" y="52" class="eyebrow">03 — STACK</text>
+    body = f"""  <text x="40" y="52" class="eyebrow">04 — STACK</text>
   <text x="{W - 40}" y="52" text-anchor="end" class="eyebrow">DAILY DRIVERS</text>
   <rect x="{CASE_X}" y="{CASE_Y}" width="{CASE_W}" height="{CASE_H}" rx="16" fill="url(#case)"/>
   <rect x="{CASE_X + .5}" y="{CASE_Y + .5}" width="{CASE_W - 1}" height="{CASE_H - 1}" rx="15.5" fill="none" stroke="url(#case-edge)"/>

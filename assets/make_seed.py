@@ -254,7 +254,7 @@ def svg():
   <line x1="0" y1="{HORIZON}" x2="{W}" y2="{HORIZON}" stroke="url(#soil-line)" stroke-width="1" class="soil-line"/>
   <g class="specks">{soil}</g>
   {specks}
-  <text x="40" y="52" class="eyebrow fade" style="animation-delay:.05s">04 — TOHUM</text>
+  <text x="40" y="52" class="eyebrow fade" style="animation-delay:.05s">05 — TOHUM</text>
   <text x="{W - 40}" y="52" text-anchor="end" class="eyebrow fade" style="animation-delay:.05s">GOODBYE, WORLD.</text>
   {poem()}
   {measure(SY - 128, SY + roots.deepest, grown - .6)}
